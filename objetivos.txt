@@ -6,3 +6,7 @@ y así poder mejorar mi perfomance en mi puesto de trabajo.
 
 Mi segundo objetivo es obtener conocimiento sobre los diferentes lenguajes de programacion
 que existan y ganar autonomía desarrollando proyectos completos.
+
+Mi tercer objetivo graduarme en el master de full stack dominando tanto tecnologías
+del frontend como la lógica del backend. Poder trabajar con bases de datos y así 
+mejorar mi posición y comunicación con los demás miembros del equipo de desarrollo de mi empresa
