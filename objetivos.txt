@@ -3,3 +3,6 @@ Mi primer commit
 Mi primer objetivo a conseguir en este master es mejorar y solificar mis conocimientos
 en front y aprender a manejarme en el backend con diferentes lenguajes de programación
 y así poder mejorar mi perfomance en mi puesto de trabajo.
+
+Mi segundo objetivo es obtener conocimiento sobre los diferentes lenguajes de programacion
+que existan y ganar autonomía desarrollando proyectos completos.
