@@ -14,3 +14,6 @@ html, css y js.
 4. A nivel de backend, realicé un curso de principiante a avanzado para aprender a programar 
 en el back con php. Actualmente en mi trabajo también me meto en cosas de backend pero no tan en 
 profundidad. Tema de APis sí que trabajo, redirecciones, logs, tracking de datos y demás.
+
+5. En mi empleo actual es donde aprendí a utilizar gi y control de versiones además de trabajar
+con el equipo de desarrollo
