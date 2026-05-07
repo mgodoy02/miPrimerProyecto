@@ -2,3 +2,5 @@ Mis conocimientos en programación son los siguientes
 
 1. Programación en python básico. Dí una asignatura en la carrera pero no 
 me acuerdo de mucho.
+
+2. He trabajado con bases de datos relacionales MySQL también en la carrera
