@@ -10,3 +10,7 @@ HTML5, CSS con bootstrap, y javascript sin ningún framework.
 De ahí conseguí trabajo como programadora front end y diseño y actualmente me dedico
 a la creación de desarrollo front end para landings y también hago desarrollo web utilizando
 html, css y js.
+
+4. A nivel de backend, realicé un curso de principiante a avanzado para aprender a programar 
+en el back con php. Actualmente en mi trabajo también me meto en cosas de backend pero no tan en 
+profundidad. Tema de APis sí que trabajo, redirecciones, logs, tracking de datos y demás.
