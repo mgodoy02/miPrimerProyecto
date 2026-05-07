@@ -4,3 +4,9 @@ Mis conocimientos en programación son los siguientes
 me acuerdo de mucho.
 
 2. He trabajado con bases de datos relacionales MySQL también en la carrera
+
+3. En temas de front tengo más conocimiento. Comencé en la universidad con HTML, CSS y Javascript.
+HTML5, CSS con bootstrap, y javascript sin ningún framework.
+De ahí conseguí trabajo como programadora front end y diseño y actualmente me dedico
+a la creación de desarrollo front end para landings y también hago desarrollo web utilizando
+html, css y js.
