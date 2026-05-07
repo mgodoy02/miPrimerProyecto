@@ -17,3 +17,5 @@ profundidad. Tema de APis sí que trabajo, redirecciones, logs, tracking de dato
 
 5. En mi empleo actual es donde aprendí a utilizar gi y control de versiones además de trabajar
 con el equipo de desarrollo
+
+6. De mongo, express, angular (sé un poco), y node.js no tengo conocimiento
